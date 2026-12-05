@@ -14,6 +14,7 @@ Under **Assets**, download `MaliceDevelops_BO2_Mods_Installer_v<version>.zip`. *
 | --- | --- |
 | [Apothicon Servant](https://github.com/MaliceDevelops/apothicon-servant-bo2) | Black Ops 3's Shadows of Evil wonder weapon: black holes that drag zombies in and crush them. In the Mystery Box. |
 | [Upgraded Cymbal Monkey](https://github.com/MaliceDevelops/upgraded-cymbal-monkey-bo2) | Black Ops 3's Pack-a-Punched Cymbal Monkey: hold your monkeys out at Pack-a-Punch for BO3's bass pulse, dubstep song and bigger explosion. |
+| [R.A.I. K-84](https://github.com/MaliceDevelops/rai-k84-bo2) | Black Ops Cold War's Firebase Z wonder weapon: bolts that burn zombies away, and an alt-fire field that slows them and blows up. In the Mystery Box. |
 
 ## Before you start
 
@@ -155,7 +156,7 @@ Press **Uninstall all** in the window, or double-click **Uninstall.bat** (it ope
 ## How it stays lean
 
 - **One small shared file.** BO2 only loads a mod's fastfiles from a couple of fixed slots, so all of my mods share one small file (a few MB: weapon stats, models, animations, effects). With Zombies Declassified, that leaves its second free slot for someone else's mod.
-- **Everything heavy is per mod.** Each mod's textures, scripts and sounds are separate files, and only the ticked mods' files are downloaded and installed. The game streams the textures in when they're on screen.
+- **Everything heavy is per mod.** Each mod's textures, scripts and sounds are separate files, and only the ticked mods' files are downloaded and installed. The game streams the textures in when they're on screen. A mod can also have a small loose file in Plutonium's `raw` folder (the R.A.I. K-84's ammo counter hook); another mod's file there is never overwritten.
 - **Each mod comes from its own GitHub page,** and every file is checked (SHA-256) before anything is installed. Nothing changes until all downloads are done.
 - **Alongside Zombies Declassified** copies Zombies Declassified's own small files (about 16 MB) into the second entry; its maps and sounds are shared, not copied. The installer brings that copy up to date every time it runs.
 

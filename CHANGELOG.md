@@ -1,5 +1,11 @@
 # Changelog
 
+## Installer 1.3 (pack 4)
+
+- New mod: the [R.A.I. K-84](https://github.com/MaliceDevelops/rai-k84-bo2).
+- A mod can bring a small loose file for Plutonium's `raw` folder (the K-84's ammo counter hook). It's installed, repaired, turned off / on and uninstalled with the mod; if another mod already has a file there, it's left alone.
+- Installers from earlier packs update themselves to 1.3 the next time they run.
+
 ## Installer 1.2 (pack 3)
 
 - Everything happens in the installer's window - no more console. It shows each download and install step with a progress bar (Show details lists every file and where it goes), and problems with what to do and Try again.
